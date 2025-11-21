@@ -1,0 +1,165 @@
+
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+#myheader {
+    background-color: rgb(227, 119, 119);
+    color: rgb(65, 8, 8);
+    padding: 15px;
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.highlight {
+    color: rgb(65, 8, 8);
+}
+
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    background-color: rgb(96, 14, 21);
+    color: rgb(152, 230, 168);
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 8px 12px;
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+    background-color: rgb(173, 170, 201);
+    color: rgb(27, 68, 91);
+}
+
+#main {
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 100px;
+    padding: 15px;
+    background-color: paleturquoise;
+}
+
+#main img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+
+#skills ul {
+    list-style-position: inside;
+    display: inline-block;
+    text-align: left;
+    margin-top: 30px;
+    padding: 0px;
+}
+
+
+#bottom {
+    background-color: rgb(96, 14, 21);
+    color: rgb(255, 235, 235);
+    text-align: center;
+    padding: 20px;
+}
+
+
+@media (max-width: 768px) {
+    #myheader {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px auto;
+        width: 80%;
+    }
+
+    #main {
+        margin: 20px;
+        padding: 10px;
+    }
+
+    #main h2, #main h3 {
+        font-size: 1.1rem;
+    }
+
+    #main p {
+        font-size: 0.9rem;
+        text-align: justify;
+        padding: 0 10px;
+    }
+
+    #skills ul {
+        font-size: 0.9rem;
+    }
+
+    
+    footer h1 {
+        display: none;
+    }
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    #myheader {
+        font-size: 1.2rem;
+    }
+
+    nav a {
+        padding: 10px 14px;
+        margin: 5px;
+    }
+
+    #main {
+        margin: 40px;
+        padding: 20px;
+    }
+
+    #main article {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #skills ul {
+        font-size: 1rem;
+    }
+}
+
+
+@media (min-width: 1025px) {
+    #main article {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    #main p {
+        max-width: 500px;
+        text-align: left;
+        font-size: 1rem;
+    }
+
+    #main img {
+        width: 400px;
+        height: auto;
+    }
+
+    #skills ul {
+        font-size: 1.1rem;
+    }
+}

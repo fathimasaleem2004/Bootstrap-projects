@@ -1,0 +1,152 @@
+h1 {
+    background-color: rgb(98, 13, 13);
+    color: white;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+#main-div {
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+fieldset {
+    background-color: paleturquoise;
+    max-width: 100%;
+    margin: 0 auto;
+    display: block;
+}
+
+legend {
+    background-color: rgb(249, 113, 125);
+    color: rgb(98, 13, 13);
+}
+
+button {
+    text-decoration: none;
+    background-color: rgb(96, 14, 21);
+    color: white;
+    border-radius: 2px;
+    padding: 3px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#home {
+    text-decoration: none;
+    background-color: rgb(96, 14, 21);
+    color: white;
+    border-radius: 8px;
+    padding: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#home:hover {
+    background-color: rgb(130, 25, 32);
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: rgb(96, 14, 21);
+    color: white;
+    width: 100%;
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.4rem;
+        padding: 15px;
+    }
+
+    #main-div {
+        width: 90%;
+        margin-top: 10px;
+    }
+
+    fieldset {
+        width: 90%;
+        padding: 15px;
+    }
+
+    input,
+    textarea {
+        font-size: 0.9rem;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        font-size: 1rem;
+    }
+
+    #home {
+        display: block;
+        margin: 20px auto;
+        width: 80%;
+        font-size: 0.95rem;
+    }
+
+    footer {
+        font-size: 0.9rem;
+        padding: 15px;
+    }
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    #main-div {
+        width: 80%;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    fieldset {
+        width: 85%;
+        padding: 25px;
+    }
+
+    input,
+    textarea {
+        font-size: 1rem;
+    }
+
+    button {
+        padding: 10px 20px;
+    }
+
+    #home {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 1025px) {
+    #main-div {
+        width: 60%;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    fieldset {
+        width: 60%;
+        padding: 30px;
+    }
+
+    input,
+    textarea {
+        font-size: 1.05rem;
+    }
+}
